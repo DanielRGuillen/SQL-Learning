@@ -18,8 +18,6 @@ explore, transform, and analyze data to generate insights.
 
 ## Concepts learned
 
-## Concepts learned
-
 I learned about the theoretical foundations of data analysis and database architectures. The key concepts I learned include:
 
 - **Data Analysis Workflow:** Understanding the complete data lifecycle, from source systems and ETL (Extract, Transform, Load) processes to data warehousing, querying, and final presentation.
